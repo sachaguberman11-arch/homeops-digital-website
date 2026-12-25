@@ -11,7 +11,6 @@
 
     :root {
       --navy: #0F172A;
-      --navy-mid: #1E293B;
       --slate: #64748B;
       --blue: #2563EB;
       --blue-dark: #1D4ED8;
@@ -100,29 +99,13 @@
       justify-content: space-between;
     }
 
-    .logo {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 800;
-      font-size: 18px;
-      color: var(--navy);
-      letter-spacing: -0.3px;
+    .nav-inner img { height: 44px; }
+    .nav-inner .btn { white-space: nowrap; }
+
+    @media (max-width: 480px) {
+      .nav-inner img { height: 28px; }
+      .nav-inner .btn { font-size: 14px; padding: 11px 14px; }
     }
-
-    .logo-icon {
-      width: 32px;
-      height: 32px;
-      background: var(--blue);
-      border-radius: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .logo-icon svg { width: 18px; height: 18px; fill: white; }
-
-    .logo span { color: var(--blue); }
 
     /* ── HERO ── */
     .hero {
@@ -182,7 +165,7 @@
     }
 
     @media (max-width: 760px) {
-      .diff-inner { grid-template-columns: 1fr; }
+      .diff-inner { grid-template-columns: minmax(0, 1fr); }
     }
 
     /* Browser mockup */
@@ -484,7 +467,7 @@
 
     .stat-label { font-size: 14px; color: #94A3B8; line-height: 1.5; }
 
-    .case-study-note { margin-top: 32px; font-size: 14px; color: #475569; font-style: italic; }
+    .case-study-note { margin-top: 32px; font-size: 14px; color: #94A3B8; font-style: italic; }
 
     /* ── ABOUT ── */
     .about { padding: 80px 0; background: var(--white); }
@@ -509,6 +492,7 @@
 
     .about-photo-box img {
       width: 100%;
+      height: auto;
       display: block;
       object-fit: cover;
     }
@@ -651,7 +635,7 @@
     /* ── FOOTER ── */
     footer {
       background: var(--navy);
-      color: #64748B;
+      color: #94A3B8;
       text-align: center;
       padding: 24px;
       font-size: 13px;
@@ -663,7 +647,7 @@
   <!-- NAV -->
   <nav>
     <div class="container nav-inner">
-      <img src="assets/homeops-logo.svg" alt="HomeOps Digital" style="height:44px;" />
+      <img src="assets/homeops-logo.svg" alt="HomeOps Digital" />
       <a href="https://calendly.com/sacha-homeopsdigital/introcall" target="_blank" class="btn">Book a Free Call</a>
     </div>
   </nav>
@@ -754,7 +738,7 @@
               </div>
             </div>
             <div class="lp-body">
-              <button class="lp-cta-btn">Get a Free Estimate →</button>
+              <div class="lp-cta-btn">Get a Free Estimate →</div>
               <div class="lp-trust">
                 <div class="lp-trust-item"><span class="icon">⭐</span> 4.9 rating (80+ reviews)</div>
                 <div class="lp-trust-item"><span class="icon">✓</span> Fully insured</div>
@@ -832,7 +816,7 @@
     <div class="container">
       <div class="about-inner">
         <div class="about-photo-box">
-          <img src="assets/sacha.jpg" alt="Sacha" />
+          <img src="assets/sacha.jpg" alt="Sacha" width="1440" height="960" loading="lazy" />
         </div>
         <div class="about-copy">
           <div class="about-name">I'm Sacha.</div>
