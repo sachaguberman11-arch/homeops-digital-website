@@ -100,6 +100,14 @@
       justify-content: space-between;
     }
 
+    .nav-inner img { height: 44px; }
+    .nav-inner .btn { white-space: nowrap; }
+
+    @media (max-width: 480px) {
+      .nav-inner img { height: 28px; }
+      .nav-inner .btn { font-size: 14px; padding: 11px 14px; }
+    }
+
     .logo {
       display: flex;
       align-items: center;
@@ -663,7 +671,7 @@
   <!-- NAV -->
   <nav>
     <div class="container nav-inner">
-      <img src="assets/homeops-logo.svg" alt="HomeOps Digital" style="height:44px;" />
+      <img src="assets/homeops-logo.svg" alt="HomeOps Digital" />
       <a href="https://calendly.com/sacha-homeopsdigital/introcall" target="_blank" class="btn">Book a Free Call</a>
     </div>
   </nav>
